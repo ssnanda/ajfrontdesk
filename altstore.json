@@ -15,12 +15,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.8",
-          "buildVersion": "9",
-          "date": "2026-11-14",
-          "localizedDescription": "Build 1.0.8+9",
+          "version": "1.0.9",
+          "buildVersion": "10",
+          "date": "2026-12-04",
+          "localizedDescription": "Build 1.0.9+10",
           "downloadURL": "https://github.com/ssnanda/ajfrontdesk/releases/download/ios-latest/ajfrontdesk.ipa",
-          "size": 7519898,
+          "size": 7519900,
           "minOSVersion": "13.0"
         }
       ]
